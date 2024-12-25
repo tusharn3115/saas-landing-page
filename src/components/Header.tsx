@@ -79,8 +79,8 @@ const Header = () => {
         </NavigationMenu>
 
         <div className="flex items-center gap-2 justify-end max-lg:hidden">
-          <Button variant='ghost'>Sign In</Button>
-          <Button>Sign In</Button>
+          <Button variant='ghost' className="text-base">Sign In</Button>
+          <Button className="bg-[#F1943A] hover:bg-[#C1742E] text-base">Sign In</Button>
         </div>
 
         <Popover>

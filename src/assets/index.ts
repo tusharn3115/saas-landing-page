@@ -6,6 +6,7 @@
 import favicon from '@/assets/favicon.svg';
 import logo from '@/assets/logo.svg';
 import heroBanner from '@/assets/hero-banner.png';
+import bannerVideo from '@/assets/openai-demo.mp4';
 import brand1 from '@/assets/brand-logo-1.svg';
 import brand2 from '@/assets/brand-logo-2.svg';
 import brand3 from '@/assets/brand-logo-3.svg';
@@ -29,6 +30,7 @@ export {
   favicon,
   logo,
   heroBanner,
+  bannerVideo,
   brands,
   feature1,
   feature2,
