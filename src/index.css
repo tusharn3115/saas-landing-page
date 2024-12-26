@@ -89,4 +89,35 @@
     /* responsive */
     md:py-16;
   }
+
+  .section-head {
+    @apply pb-8 text-center
+
+    /* responsive medium */
+    md:pb-16
+
+
+    /* responsive large */
+    lg:max-w-screen-sm
+    lg:mx-auto;
+  }
+
+
+  .section-subtitle {
+    @apply text-[#F1943A] text-base font-medium uppercase; 
+  }
+
+  .section-title {
+    @apply text-foreground text-3xl font-semibold leading-snug py-3
+
+    /* responsive medium */
+    md:text-[40px];
+  }
+
+  .section-text {
+    @apply text-muted-foreground 
+
+    /* responsive md */
+    md:text-xl
+  }
 }

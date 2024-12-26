@@ -146,33 +146,33 @@ export const featureData = {
   features: [
     {
       icon: <ChartPie size={32} />,
-      iconBoxColor: 'bg-blue-600',
+      iconBoxColor: 'bg-[#F1943A]',
       title: 'Advance Analytics',
       desc: 'Experience advanced analytics capabilities that enable you to dive deep into data, uncover meaningful patterns, and derive actionable insights',
       imgSrc: feature1,
     },
     {
       icon: <Files size={32} />,
-      iconBoxColor: 'bg-cyan-500',
+      iconBoxColor: 'bg-[#F1943A]',
       title: 'Automated Reports',
       desc: 'Save time and effort with automated reporting, generating comprehensive and accurate reports automatically, streamlining your data analysis',
       imgSrc: feature2,
     },
     {
       icon: <UserRoundPen size={32} />,
-      iconBoxColor: 'bg-yellow-500',
+      iconBoxColor: 'bg-[#F1943A]',
       title: 'Retention Report',
       desc: 'Enhance retention with our report, maximizing customer engagement and loyalty for business',
     },
     {
       icon: <GitFork size={32} />,
-      iconBoxColor: 'bg-red-500',
+      iconBoxColor: 'bg-[#F1943A]',
       title: 'A/B Test Variants',
       desc: 'Efficiently compare A/B test variants to determine the most effective strategies',
     },
     {
       icon: <Blocks size={32} />,
-      iconBoxColor: 'bg-purple-500',
+      iconBoxColor: 'bg-[#F1943A]',
       title: 'Integration Directory',
       desc: 'Seamlessly integrate with our directory, maximizing efficiency and unlocking the full potentials',
     },
