@@ -82,4 +82,11 @@
     /* responsive for xl screen */
     2xl:max-w-screen-xl;
   }
+
+  .section {
+    @apply py-8
+
+    /* responsive */
+    md:py-16;
+  }
 }

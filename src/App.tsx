@@ -9,6 +9,7 @@ import { ReactLenis } from "lenis/react";
 // imports components
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import Banner from "./components/Banner";
 
 const App = () => {
   return (
@@ -17,6 +18,7 @@ const App = () => {
         <Header />
         <main>
           <Hero />
+          <Banner />
         </main>
       </div>
     </ReactLenis>
