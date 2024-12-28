@@ -12,6 +12,7 @@ import Hero from "./components/Hero";
 import Banner from "./components/Banner";
 import Features from "./components/Features";
 import Process from "./components/Process";
+import Overview from "./components/Overview";
 
 const App = () => {
   return (
@@ -23,6 +24,7 @@ const App = () => {
           <Banner />
           <Features />
           <Process />
+          <Overview />
         </main>
       </div>
     </ReactLenis>
