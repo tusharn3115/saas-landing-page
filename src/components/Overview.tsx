@@ -120,10 +120,11 @@ const Overview = () => {
               className="flex flex-wrap justify-center gap-5 md:gap-10 xl:gap-8"
             >
               {overviewData.list.map(({ title, text }, index) => (
-                <motion.div 
-                variants={variants.fadeInLeft}
-                className="text-center" 
-                key={index}>
+                <motion.div
+                  variants={variants.fadeInLeft}
+                  className="text-center"
+                  key={index}
+                >
                   <h3 className="text-3xl">{title}</h3>
 
                   <p className="text-muted-foreground">{text}</p>
